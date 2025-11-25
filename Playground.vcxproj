@@ -138,6 +138,12 @@
     <ClInclude Include="cpr_usage.h" />
     <ClInclude Include="fmt_usage.h" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Readme.md" />
+    <None Include="vcpkg-configuration.json" />
+    <None Include="vcpkg-kullanımı.md" />
+    <None Include="vcpkg.json" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

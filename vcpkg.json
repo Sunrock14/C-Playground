@@ -1,0 +1,7 @@
+{
+  "name": "playground",
+  "dependencies": [
+    "fmt",
+    "cpr"
+  ]
+}
