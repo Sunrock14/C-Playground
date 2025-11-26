@@ -18,16 +18,25 @@
     <ClCompile Include="fmt_usage.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="main.cpp" />
     <ClCompile Include="cpr_usage.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="boost_usage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="test.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="fmt_usage.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="cpr_usage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="boost_usage.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
