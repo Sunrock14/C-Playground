@@ -1,6 +1,7 @@
 #include "fmt_usage.h"
 #include "cpr_usage.h"
 #include "boost_usage.h"
+#include "openssl_usage.h"
 
 namespace mainView {
 	void fmt_func_view() {
@@ -20,12 +21,16 @@ namespace mainView {
 		BoostExamples::formatExample();
 
 	}
+
+	void openssl_func_view() {
+		openssl_usage::run_all_examples();
+	}
 }
 
 
 int main() {
 
-	mainView::boost_func_view();
+	mainView::openssl_func_view();
 
 	return 0;
 }
