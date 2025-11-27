@@ -130,6 +130,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="arrays_usage.cpp" />
     <ClCompile Include="boost_usage.cpp" />
     <ClCompile Include="cpr_usage.cpp" />
     <ClCompile Include="fmt_usage.cpp" />
@@ -139,6 +140,7 @@
     <ClCompile Include="test.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="arrays_usage.h" />
     <ClInclude Include="boost_usage.h" />
     <ClInclude Include="cpr_usage.h" />
     <ClInclude Include="fmt_usage.h" />

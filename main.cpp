@@ -6,6 +6,7 @@
 
 namespace mainView {
 	void fmt_func_view() {
+		//fmtusage:: bunlar fonksiyonun nereden geldiðini anlatýyor
 		fmtusage::color();
 		fmtusage::numbered_formatting();
 	}
@@ -21,6 +22,10 @@ namespace mainView {
 		BoostExamples::lexicalCastExample();
 		BoostExamples::formatExample();
 
+	}
+
+	void operators_view() {
+		operators::operators_example();
 	}
 
 	void openssl_func_view() {
