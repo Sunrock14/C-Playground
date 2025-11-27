@@ -31,6 +31,9 @@
     <ClCompile Include="openssl_usage.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="icu_usage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="fmt_usage.h">
@@ -43,6 +46,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="openssl_usage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="icu_usage.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

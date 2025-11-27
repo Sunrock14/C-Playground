@@ -133,6 +133,7 @@
     <ClCompile Include="boost_usage.cpp" />
     <ClCompile Include="cpr_usage.cpp" />
     <ClCompile Include="fmt_usage.cpp" />
+    <ClCompile Include="icu_usage.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="openssl_usage.cpp" />
     <ClCompile Include="test.cpp" />
@@ -141,6 +142,7 @@
     <ClInclude Include="boost_usage.h" />
     <ClInclude Include="cpr_usage.h" />
     <ClInclude Include="fmt_usage.h" />
+    <ClInclude Include="icu_usage.h" />
     <ClInclude Include="openssl_usage.h" />
   </ItemGroup>
   <ItemGroup>
