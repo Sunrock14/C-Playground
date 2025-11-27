@@ -2,9 +2,11 @@
 #include "fmt_usage.h"
 #include "cpr_usage.h"
 #include "boost_usage.h"
+#include "operators.h"
 
 namespace mainView {
 	void fmt_func_view() {
+		//fmtusage:: bunlar fonksiyonun nereden geldiðini anlatýyor
 		fmtusage::color();
 		fmtusage::numbered_formatting();
 	}
@@ -20,6 +22,10 @@ namespace mainView {
 		BoostExamples::lexicalCastExample();
 		BoostExamples::formatExample();
 
+	}
+
+	void operators_view() {
+		operators::operators_example();
 	}
 }
 

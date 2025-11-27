@@ -1,8 +1,6 @@
 #include "boost_usage.h"
 
-#include <boost/lexical_cast.hpp>
-#include <boost/format.hpp>
-
+//AI'in verdiði örnek
 void BoostExamples::lexicalCastExample() {
     std::cout << "\n=== 1. BOOST LEXICAL CAST ===\n";
 
@@ -32,7 +30,7 @@ void BoostExamples::lexicalCastExample() {
         std::cerr << "Hata: " << e.what() << std::endl;
     }
 }
-
+// AI'in verdiði örnek
 void BoostExamples::formatExample() {
     std::cout << "\n=== 2. BOOST FORMAT ===\n";
 
@@ -50,4 +48,3 @@ void BoostExamples::formatExample() {
     std::cout << boost::format("Onluk: %d, Onaltýlýk: %x, Bilimsel: %e\n")
         % 255 % 255 % 255.0;
 }
-
