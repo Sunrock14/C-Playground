@@ -1,6 +1,6 @@
 #include <string>
 
-namespace operators 
+namespace operator_usage 
 {
 	void operators_example();
 }

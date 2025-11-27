@@ -13,6 +13,9 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Docs">
+      <UniqueIdentifier>{8e11441c-8710-4c79-b6ec-7ea838dd8528}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="fmt_usage.cpp">
@@ -34,6 +37,15 @@
     <ClCompile Include="icu_usage.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="arrays_usage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="operators.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="freeimage_usage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="fmt_usage.h">
@@ -51,11 +63,27 @@
     <ClInclude Include="icu_usage.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="arrays_usage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="operators.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="freeimage_usage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <None Include="vcpkg-kullanımı.md" />
-    <None Include="Readme.md" />
     <None Include="vcpkg.json" />
     <None Include="vcpkg-configuration.json" />
+    <None Include="vcpkg-kullanımı.md">
+      <Filter>Docs</Filter>
+    </None>
+    <None Include="Readme.md">
+      <Filter>Docs</Filter>
+    </None>
+    <None Include="SharedAndStaticLibrary.md">
+      <Filter>Docs</Filter>
+    </None>
   </ItemGroup>
 </Project>

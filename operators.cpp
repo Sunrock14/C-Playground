@@ -2,7 +2,7 @@
 #include <fmt/core.h>
 #include <iostream>
 
-namespace operators 
+namespace operator_usage 
 {
 	void operators_example() 
 	{
