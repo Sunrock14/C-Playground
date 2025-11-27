@@ -26,6 +26,10 @@ Bunu yaptýðýmýzda vcpkg ile yüklediðimiz kütüphaneler otomatik olarak visual stu
 #include "sqlite3.h"
 ```
 
+```bash
+vcpks search <kütüphane-ismi>
+```
+
 
 Ardýndan vcpkg kullanarak kütüphane yükleyebilirsiniz.
 ```bash

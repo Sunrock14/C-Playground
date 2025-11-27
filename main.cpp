@@ -1,4 +1,3 @@
-#include <iostream>
 #include "fmt_usage.h"
 #include "cpr_usage.h"
 #include "boost_usage.h"
@@ -23,13 +22,13 @@ namespace mainView {
 	}
 }
 
-int main() {
-	std::cout << "Hello, World!" << std::endl;
 
-	//mainView::fmt_func_view();
-	//mainView::cpr_func_view();
+int main() {
+
 	mainView::boost_func_view();
 
 	return 0;
 }
+
+
 
