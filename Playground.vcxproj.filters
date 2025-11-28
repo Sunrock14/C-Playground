@@ -13,7 +13,7 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-    <Filter Include="Docs">
+    <Filter Include="docs">
       <UniqueIdentifier>{8e11441c-8710-4c79-b6ec-7ea838dd8528}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
@@ -77,13 +77,19 @@
     <None Include="vcpkg.json" />
     <None Include="vcpkg-configuration.json" />
     <None Include="vcpkg-kullanımı.md">
-      <Filter>Docs</Filter>
+      <Filter>docs</Filter>
     </None>
     <None Include="Readme.md">
-      <Filter>Docs</Filter>
+      <Filter>docs</Filter>
     </None>
-    <None Include="SharedAndStaticLibrary.md">
-      <Filter>Docs</Filter>
+    <None Include="CppNotları.md">
+      <Filter>docs</Filter>
+    </None>
+    <None Include="CppBasics.md">
+      <Filter>docs</Filter>
+    </None>
+    <None Include="HowtoWriteProfesionalProject.md">
+      <Filter>docs</Filter>
     </None>
   </ItemGroup>
 </Project>

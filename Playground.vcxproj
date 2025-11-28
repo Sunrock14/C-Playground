@@ -152,8 +152,10 @@
     <ClInclude Include="operators.h" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="CppBasics.md" />
+    <None Include="HowtoWriteProfesionalProject.md" />
     <None Include="Readme.md" />
-    <None Include="SharedAndStaticLibrary.md" />
+    <None Include="CppNotları.md" />
     <None Include="vcpkg-configuration.json" />
     <None Include="vcpkg-kullanımı.md" />
     <None Include="vcpkg.json" />

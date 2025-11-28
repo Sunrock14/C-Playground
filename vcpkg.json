@@ -2,6 +2,8 @@
   "name": "playground",
   "dependencies": [
     "fmt",
-    "cpr"
+    "cpr",
+    "icu",
+    "boost"
   ]
 }
