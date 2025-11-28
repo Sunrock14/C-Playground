@@ -160,6 +160,9 @@
     <None Include="vcpkg-kullanımı.md" />
     <None Include="vcpkg.json" />
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\Pictures\wallpaper\image.jpeg" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

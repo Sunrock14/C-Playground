@@ -1,9 +1,10 @@
 {
   "name": "playground",
   "dependencies": [
-    "fmt",
+    "boost",
     "cpr",
+    "fmt",
     "icu",
-    "boost"
+    "freeimage"
   ]
 }

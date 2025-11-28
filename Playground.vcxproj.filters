@@ -92,4 +92,9 @@
       <Filter>docs</Filter>
     </None>
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\Pictures\wallpaper\image.jpeg">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
 </Project>
