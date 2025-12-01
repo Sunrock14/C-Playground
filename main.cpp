@@ -3,8 +3,8 @@
 #include "boost_usage.h"
 #include "openssl_usage.h"
 #include "icu_usage.h"
-#include "operators.h"
 #include "freeimage_usage.h"
+#include "cpp_basics.h"
 
 namespace mainView {
 	void fmt_func_view() {
@@ -27,7 +27,7 @@ namespace mainView {
 	}
 
 	void operators_view() {
-		operator_usage::operators_example();
+		cpp_basics::operators_example();
 	}
 
 	void openssl_func_view() {

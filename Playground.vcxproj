@@ -130,7 +130,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="arrays_usage.cpp" />
+    <ClCompile Include="cpp_basics.cpp" />
     <ClCompile Include="boost_usage.cpp" />
     <ClCompile Include="cpr_usage.cpp" />
     <ClCompile Include="fmt_usage.cpp" />
@@ -138,18 +138,16 @@
     <ClCompile Include="icu_usage.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="openssl_usage.cpp" />
-    <ClCompile Include="operators.cpp" />
     <ClCompile Include="test.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="arrays_usage.h" />
+    <ClInclude Include="cpp_basics.h" />
     <ClInclude Include="boost_usage.h" />
     <ClInclude Include="cpr_usage.h" />
     <ClInclude Include="fmt_usage.h" />
     <ClInclude Include="freeimage_usage.h" />
     <ClInclude Include="icu_usage.h" />
     <ClInclude Include="openssl_usage.h" />
-    <ClInclude Include="operators.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="CppBasics.md" />
