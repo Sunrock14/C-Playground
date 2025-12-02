@@ -12,32 +12,23 @@ namespace mainView {
 		fmtusage::color();
 		fmtusage::numbered_formatting();
 	}
-
 	void cpr_func_view() {
 		std::string lat = "41,0138";
 		std::string lng = "28,9497";
 		std::string result = _api_request_helper::GetWeatherByLatitudeAndLongitude(lat, lng);
 		std::cout << result << std::endl;
 	}
-
 	void boost_func_view() {
 		BoostExamples::lexicalCastExample();
 		BoostExamples::formatExample();
 
 	}
-
-	void operators_view() {
-		cpp_basics::operators_example();
-	}
-
 	void openssl_func_view() {
 		openssl_usage::run_all_examples();
 	}
-
 	void icu_func_view() {
 		icu_usage::run_all_examples();
 	}
-
 	void freeimage_func_view() {
 		using namespace freeimage_usage;
 
@@ -139,6 +130,12 @@ namespace mainView {
 		// FreeImage'ı sonlandır
 		FreeImageHelper::deinitialize();
 	}
+
+	void operators_view() {
+		cpp_basics::BasicExamples basic;
+		basic.operators_example();
+	}
+
 }
 
 

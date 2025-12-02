@@ -130,8 +130,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="cpp_basics.cpp" />
     <ClCompile Include="boost_usage.cpp" />
+    <ClCompile Include="cpp_basics.cpp" />
     <ClCompile Include="cpr_usage.cpp" />
     <ClCompile Include="fmt_usage.cpp" />
     <ClCompile Include="freeimage_usage.cpp" />
@@ -141,8 +141,8 @@
     <ClCompile Include="test.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="cpp_basics.h" />
     <ClInclude Include="boost_usage.h" />
+    <ClInclude Include="cpp_basics.h" />
     <ClInclude Include="cpr_usage.h" />
     <ClInclude Include="fmt_usage.h" />
     <ClInclude Include="freeimage_usage.h" />

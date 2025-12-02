@@ -5,22 +5,52 @@
 
 namespace cpp_basics
 {
-	void variables_example();
-	void operators_example();
-	void arrays_example();
-	void conditionals_example();
-	void loops_example();
-	void references_example();
-	void pointers_example();
-	void functions_example();
-	void classes_example();
-	void io_example();
+	class BasicExamples {
+	public:
+		/// <summary>
+		/// Deðiþken tanýmlama ve kullanma örnekleri
+		/// </summary>
+		void variables_example();
+		/// <summary>
+		/// Dizi tanýmlama 
+		/// </summary>
+		void arrays_example();
+		/// <summary>
+		/// Operatör kullanýmý
+		/// </summary>
+		void operators_example();
+		/// <summary>
+		///if-else, switch ve Ternary örnekleri
+		/// </summary>
+		void conditionals_example();
+		/// <summary>
+		/// Döngü örnekleri
+		/// </summary>
+		void loops_example();
+	};	
+	class PointerExamples {
+	public:
+		/// <summary>
+		/// Referans
+		/// </summary>
+		void references_example();
+		/// <summary>
+		/// Pointer kullanýmý
+		/// </summary>
+		void pointers_example();
+	};
 
-	// other
-
-	void regex_example();
-	void stl_example();
-	void smart_pointers_example();
-	void thread_example();
-	void random_number_example();
+	class AdvancedExamples {
+	public:
+		/// <summary>
+		/// 
+		/// </summary>
+		void functions_example(int x, std::string y, bool z);
+		void io_example();
+		void regex_example();
+		void stl_example();
+		void smart_pointers_example();
+		void thread_example();
+		void random_number_example();
+	};
 }
