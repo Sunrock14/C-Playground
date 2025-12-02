@@ -7,6 +7,24 @@
 #include "cpp_basics.h"
 
 namespace mainView {
+	cpp_basics::BasicExamples basic;	
+
+	void variables_view()
+	{
+		basic.variables_example();
+	}
+	void operators_view() {
+		basic.operators_example();
+	}
+	void conditionals_view() {
+		basic.conditionals_example();
+	}
+	void arrays_view() {
+		basic.arrays_example();
+	}
+}
+
+namespace externalLibsView {
 	void fmt_func_view() {
 		//fmtusage:: bunlar fonksiyonun nereden geldi�ini anlat�yor
 		fmtusage::color();
@@ -130,20 +148,11 @@ namespace mainView {
 		// FreeImage'ı sonlandır
 		FreeImageHelper::deinitialize();
 	}
-
-	void operators_view() {
-		cpp_basics::BasicExamples basic;
-		basic.operators_example();
-	}
-
 }
-
 
 int main() {
 
-	// mainView::icu_func_view();
-	mainView::freeimage_func_view();
-
+	mainView::variables_view();
 	return 0;
 }
 
