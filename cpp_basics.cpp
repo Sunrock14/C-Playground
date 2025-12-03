@@ -208,7 +208,61 @@ void cpp_basics::BasicExamples::conditionals_example() {
 }
 
 void cpp_basics::BasicExamples::loops_example() {
-	//loop örnekleri yapýlacak
+	using std::cout;
+	using std::endl;
+	using std::string;
+	using std::vector;
+
+	// Temel for döngüsü
+	cout << "For döngüsü:" << endl;
+	for (int i = 0; i < 3; i++) {
+		cout << i << " ";
+	}
+	cout << endl;
+
+	// While döngüsü
+	cout << "While döngüsü:" << endl;
+	int j = 0;
+	while (j < 3) {
+		cout << j << " ";
+		j++;
+	}
+	cout << endl;
+
+	// Do-while döngüsü
+	cout << "Do-while döngüsü:" << endl;
+	int k = 0;
+	do {
+		cout << k << " ";
+		k++;
+	} while (k < 3);
+	cout << endl;
+
+	// Range-based for (C++11 ve sonrasý)
+	cout << "Range-based for döngüsü:" << endl;
+	vector<string> fruits = { "elma", "armut", "muz" };
+	for (const string& fruit : fruits) {
+		cout << fruit << " ";
+	}
+	cout << endl;
+
+	// break ve continue kullanýmý
+	cout << "break ve continue örneði:" << endl;
+	for (int i = 0; i < 5; i++) {
+		if (i == 2) continue; // 2'yi atla
+		if (i == 4) break;    // 4'te döngüyü bitir
+		cout << i << " ";
+	}
+
+	cout << endl;
+	// Ýç içe döngü örneði
+	cout << "Çarpým tablosu (3x3):" << endl;
+	for (int i = 1; i <= 3; i++) {
+		for (int j = 1; j <= 3; j++) {
+			cout << i * j << " ";
+		}
+		cout << endl;
+	}
 }
 /**********************************************************************/
 //                  PointerExamples

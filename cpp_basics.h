@@ -2,6 +2,7 @@
 #include <iostream>
 #include <string>
 #include <typeinfo>
+#include <vector>
 
 namespace cpp_basics
 {
